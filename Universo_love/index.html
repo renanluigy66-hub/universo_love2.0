@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#000008" />
+  <title>Universo de Amor ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/EffectComposer.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/RenderPass.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/ShaderPass.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/LuminosityHighPassShader.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/CopyShader.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/UnrealBloomPass.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/FXAAShader.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+
+  <!-- LOADING -->
+  <div id="loader">
+    <div class="loader-ring"></div>
+    <p class="loader-text">Carregando universo...</p>
+  </div>
+
+  <div id="overlay"></div>
+
+  <button id="musicBtn" class="music-btn" title="Música">🎵</button>
+  <audio id="bgMusic" loop preload="none">
+    <source src="assets/music/ambient.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- TELA 1 — INTRO (igual à referência: card escuro centralizado) -->
+  <section id="screen1" class="screen">
+    <!-- Estrelas decorativas de fundo -->
+    <div class="bg-stars-intro"></div>
+
+    <div class="intro-card">
+      <h1 id="introTitle" class="intro-title-text"></h1>
+
+      <div class="couple-img-wrap">
+        <img
+          id="coupleImg"
+          src="assets/images/couple.png"
+          alt=""
+          onerror="this.style.display='none'; document.getElementById('coupleEmoji').style.display='flex'"
+        />
+        <span id="coupleEmoji" class="couple-emoji" style="display:none">🐻❤️🐼</span>
+      </div>
+
+      <p id="introSubtitle" class="intro-sub"></p>
+      <div id="daysCounter" class="days-counter"></div>
+      <button id="startBtn" class="btn-start"></button>
+    </div>
+  </section>
+
+  <!-- TELA 2 — UNIVERSO -->
+  <section id="screen2" class="screen">
+    <canvas id="threeCanvas"></canvas>
+
+    <div id="orbitContainer"></div>
+
+    <div id="tapHint" class="tap-hint hidden"></div>
+
+    <div id="infinityText" class="infinity-text hidden">INFINITO ∞</div>
+
+    <!-- Card full-screen (referência imagem 5) -->
+    <div id="starCard" class="star-card hidden">
+      <div class="card-inner">
+        <div class="card-top-heart">❤️</div>
+        <div id="cardImage" class="card-img-circle"></div>
+        <h2 id="cardTitle" class="card-ttl"></h2>
+        <p  id="cardText"  class="card-txt"></p>
+        <button id="cardClose" class="card-close-btn">FECHAR ✕</button>
+      </div>
+    </div>
+
+    <!-- Destiny modal -->
+    <div id="destinyModal" class="destiny-modal hidden">
+      <div class="destiny-box">
+        <div class="destiny-sparkle">✨ ⭐ ✨</div>
+        <p id="destinyText" class="destiny-txt"></p>
+        <button id="destinyClose" class="btn-start" style="margin-top:1.6rem">Fechar ❤️</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

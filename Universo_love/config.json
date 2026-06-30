@@ -1,0 +1,97 @@
+{
+  "meetDate": "2026-06-23",
+
+  "ui": {
+    "introTitle":    "I LOVE YOU",
+    "introSubtitle": "Clique para iniciar",
+    "startLabel":    "INICIAR",
+    "tapHint":       "Toque nas estrelas ✨"
+  },
+
+  "destiny": "Se você chegou até aqui, é porque cada estrela guardava um motivo para eu querer você na minha vida.\n\nEspero que esse seja apenas o começo de tudo que ainda vamos vivenciar juntos. ❤️",
+
+  "stars": [
+    {
+      "id": "sorriso",
+      "label": "Nebulosa de Beijos",
+      "emoji": "❤️",
+      "image": null,
+      "title": "Seu Sorriso",
+      "text": "Seu sorriso ilumina qualquer lugar onde você passa.\nMesmo nos dias mais comuns, ele faz tudo parecer especial.",
+      "color": "#ff6eb4",
+      "phase": 0.00, "speed": 0.18, "rf": 0.92
+    },
+    {
+      "id": "olhos",
+      "label": "Galáxias de Ti",
+      "emoji": "✨",
+      "image": null,
+      "title": "Seus Olhos",
+      "text": "Quando olho para você, o tempo parece diminuir para que eu possa aproveitar cada segundo.",
+      "color": "#4cc9f0",
+      "phase": 1.10, "speed": 0.14, "rf": 1.10
+    },
+    {
+      "id": "assunto",
+      "label": "Cada Latido Cosmos",
+      "emoji": "🌙",
+      "image": null,
+      "title": "Nossa Primeira Conversa",
+      "text": "Aquela primeira conversa...\nAinda lembro como se fosse hoje. Ela foi o começo de tudo.",
+      "color": "#c77dff",
+      "phase": 2.20, "speed": 0.22, "rf": 0.95
+    },
+    {
+      "id": "jeitinho",
+      "label": "Cruzamos el Tiempo",
+      "emoji": "💖",
+      "image": null,
+      "title": "Seu Jeitinho",
+      "text": "Tem um jeito especial em tudo que você faz.\nUma leveza que muda o ambiente ao redor.",
+      "color": "#ffd60a",
+      "phase": 3.30, "speed": 0.12, "rf": 1.20
+    },
+    {
+      "id": "destino",
+      "label": "Nuestra Estrella",
+      "emoji": "🌹",
+      "image": null,
+      "title": "Nosso Destino",
+      "text": "Talvez o universo tenha preparado esse encontro muito antes da gente imaginar.",
+      "color": "#ff4d8f",
+      "phase": 4.20, "speed": 0.16, "rf": 1.02
+    },
+    {
+      "id": "futuro",
+      "label": "Supernova Nuestra",
+      "emoji": "📖",
+      "image": null,
+      "title": "Nosso Futuro",
+      "text": "Espero que isso seja apenas o primeiro capítulo de uma história linda que vamos escrever juntos.",
+      "color": "#80ffdb",
+      "phase": 5.30, "speed": 0.13, "rf": 1.18
+    },
+    {
+      "id": "destiny",
+      "label": "Estrela do Destino",
+      "emoji": "⭐",
+      "image": null,
+      "title": "Estrela do Destino",
+      "text": "",
+      "color": "#ffe566",
+      "phase": 1.57, "speed": 0.09, "rf": 1.36,
+      "isDestiny": true
+    }
+  ],
+
+  "visual": {
+    "bloomStrength":    4.5,
+    "bloomRadius":      0.85,
+    "bloomThreshold":   0.0,
+    "chromaticAb":      0.003,
+    "filmGrain":        0.020,
+    "vignette":         1.35,
+    "exposure":         1.80,
+    "particleBaseSize": 80
+  }
+}
